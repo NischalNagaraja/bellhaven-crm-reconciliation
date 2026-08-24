@@ -1,0 +1,3 @@
+# Daily at 06:15 local machine time.
+# This only SCRAPES + PLANS; it never applies CRM writes.
+15 6 * * * cd /absolute/path/to/bellhaven_crm_reconciliation && /absolute/path/to/.venv/bin/python -m src.pipeline plan >> logs/daily.log 2>&1

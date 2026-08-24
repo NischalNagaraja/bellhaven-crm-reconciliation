@@ -1,0 +1,7 @@
+requests==2.32.4
+beautifulsoup4==4.13.4
+rapidfuzz==3.14.0
+python-dotenv==1.1.1
+streamlit==1.48.1
+pandas==2.3.1
+pytest==8.4.1
